@@ -609,6 +609,7 @@ tempi = {
     
     \barNumberCheck 57
     s4.*4 |
+    \set Score.tempoHideNote = ##t
     s8 \tempo 4. = 69 s \tempo 4. = 63 s |
     \tempo 4. = 58 s4. |
   }
